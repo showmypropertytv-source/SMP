@@ -1,15 +1,10 @@
 {
   "mcpServers": {
-    "brightdata": {
-      "command": "npx",
-      "args": ["-y", "@brightdata/mcp"],
-      "env": {
-        "API_TOKEN": "${BRIGHTDATA_API_TOKEN}"
-      }
-    },
     "timedoctor": {
       "command": "uvx",
-      "args": ["timedoctor-mcp"],
+      "args": [
+        "timedoctor-mcp"
+      ],
       "env": {
         "TD_EMAIL": "${TD_EMAIL}",
         "TD_PASSWORD": "${TD_PASSWORD}",
